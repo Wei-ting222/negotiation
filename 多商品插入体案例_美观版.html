@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>多商品插入体案例 - 美观版</title>
+    <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+    <style>
+        body {
+            font-family: 'Microsoft YaHei', Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+            min-height: 100vh;
+            position: relative;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background:
+                radial-gradient(circle at 20% 80%, rgba(120, 119, 198, 0.3) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(255, 119, 198, 0.3) 0%, transparent 50%),
+                radial-gradient(circle at 40% 40%, rgba(120, 219, 255, 0.2) 0%, transparent 50%);
+            z-index: -1;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: linear-gradient(145deg, #ffffff 0%, #f8f9ff 100%);
+            border-radius: 20px;
+            box-shadow:
+                0 20px 40px rgba(0, 0, 0, 0.1),
+                0 0 0 1px rgba(255, 255, 255, 0.2),
+                inset 0 1px 0 rgba(255, 255, 255, 0.3);
+            padding: 40px;
+            backdrop-filter: blur(10px);
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 30px;
+            font-size: 2.8em;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .mermaid-container {
+            background: linear-gradient(135deg, #fff8e1 0%, #fce4ec 50%, #f3e5f5 100%);
+            border: 2px solid transparent;
+            background-clip: padding-box;
+            border-radius: 15px;
+            padding: 25px;
+            margin: 25px 0;
+            box-shadow:
+                inset 0 2px 10px rgba(255, 193, 7, 0.1),
+                0 8px 25px rgba(0, 0, 0, 0.08);
+            position: relative;
+        }
+
+        .mermaid-container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            border-radius: 15px;
+            padding: 2px;
+            background: linear-gradient(135deg, #667eea, #764ba2, #f093fb);
+            mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            mask-composite: exclude;
+            -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+        }
+
+        .mermaid {
+            background: transparent !important;
+            position: relative;
+            z-index: 1;
+        }
+
+        .description {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            border-left: 4px solid #667eea;
+            padding: 25px;
+            margin: 25px 0;
+            border-radius: 10px;
+            font-size: 16px;
+            line-height: 1.8;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .highlight {
+            background: linear-gradient(120deg, #a8edea 0%, #fed6e3 100%);
+            padding: 20px;
+            border-radius: 12px;
+            margin: 20px 0;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .highlight h4 {
+            color: #2c3e50;
+            margin-top: 0;
+        }
+
+        .highlight ul {
+            margin: 0;
+            padding-left: 20px;
+        }
+
+        .highlight li {
+            margin: 8px 0;
+            color: #34495e;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>多商品插入体案例</h1>
+
+        <div class="description">
+            <h3>案例描述</h3>
+            <p>这是一个复杂的多商品砍价场景，展示了系统的"插入体"识别能力。顾客首先询问苹果价格，系统识别为"主商品"。在苹果砍价过程中，顾客临时询问可乐价格，系统将其标记为"插入体商品"。最终顾客回到苹果砍价并达成5元成交，而可乐保持4元报价。系统成功区分了主商品和插入体，分别记录了苹果的完整砍价过程（6块→5.5块→5块成交）和可乐的简单报价（4块），体现了系统处理复杂多商品场景的智能分析能力。
+            </p>
+        </div>
+
+        <div class="highlight">
+            <h4>核心特点</h4>
+            <ul>
+                <li><strong>主商品识别</strong>：准确识别苹果为主要砍价商品</li>
+                <li><strong>插入体检测</strong>：智能识别可乐为临时插入的次要商品</li>
+                <li><strong>分段处理</strong>：分别处理主商品和插入体的价格信息</li>
+                <li><strong>结果整合</strong>：最终整合显示所有商品的价格信息</li>
+            </ul>
+        </div>
+
+        <div class="mermaid-container">
+            <div class="mermaid">
+                flowchart TD
+                Start([开始]) --> A[顾客询问苹果价格]
+                A --> B[商家报价: 6块→5.5块]
+                B --> C[顾客询问可乐价格]
+                C --> D[商家报价: 可乐4块]
+                D --> E[顾客还价苹果: 5块]
+                E --> F[商家同意: 5块成交]
+                F --> G[系统整合结果]
+                G --> H[显示: 苹果5元, 可乐4元]
+                H --> End([结束])
+
+                %% 系统处理分支
+                A --> I{商品识别}
+                I --> I1[识别主商品: 苹果]
+                C --> J{插入体检测}
+                J --> J1[识别插入体: 可乐]
+                E --> K{成交分析}
+                K --> K1[苹果最终价: 5块]
+
+                %% 汇聚到整合
+                I1 --> G
+                J1 --> G
+                K1 --> G
+
+                %% 样式定义
+                classDef startEnd fill:#E8F5E8,stroke:#2E7D32,stroke-width:3px,color:#1B5E20
+                classDef customer fill:#E3F2FD,stroke:#1976D2,stroke-width:2px,color:#0D47A1
+                classDef merchant fill:#FFF3E0,stroke:#F57C00,stroke-width:2px,color:#E65100
+                classDef system fill:#FCE4EC,stroke:#C2185B,stroke-width:2px,color:#880E4F
+                classDef process fill:#E0F2F1,stroke:#00695C,stroke-width:2px,color:#004D40
+                classDef decision fill:#F3E5F5,stroke:#7B1FA2,stroke-width:2px,color:#4A148C
+
+                class Start,End startEnd
+                class A,C,E customer
+                class B,D,F merchant
+                class G system
+                class H process
+                class I,J,K decision
+                class I1,J1,K1 system
+            </div>
+        </div>
+
+        <div class="description">
+            <h3>技术实现</h3>
+            <p>系统通过智能的商品识别算法，能够区分主商品和插入体商品。当顾客在砍价过程中临时询问其他商品时，系统会将其标记为插入体，并分别记录价格信息。最终系统会整合所有信息，清晰地向双方展示主商品的成交价格和插入体商品的报价，确保信息的完整性和准确性。
+            </p>
+        </div>
+    </div>
+
+    <script>
+        mermaid.initialize({
+            startOnLoad: true,
+            theme: 'default',
+            sequence: {
+                useMaxWidth: true,
+                htmlLabels: true
+            }
+        });
+    </script>
+</body>
+
+</html>

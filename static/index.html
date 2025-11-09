@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>价格谈判系统</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Microsoft YaHei', Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            padding: 40px;
+            max-width: 800px;
+            width: 100%;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .header h1 {
+            color: #333;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .header p {
+            color: #666;
+            font-size: 1.1em;
+        }
+
+        .tabs {
+            display: flex;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+
+        .tab {
+            padding: 15px 30px;
+            cursor: pointer;
+            border: none;
+            background: none;
+            font-size: 1.1em;
+            color: #666;
+            transition: all 0.3s ease;
+            border-bottom: 3px solid transparent;
+        }
+
+        .tab.active {
+            color: #667eea;
+            border-bottom-color: #667eea;
+        }
+
+        .tab:hover {
+            color: #667eea;
+        }
+
+        .tab-content {
+            display: none;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: #333;
+            font-weight: 600;
+        }
+
+        .form-group textarea {
+            width: 100%;
+            min-height: 200px;
+            padding: 15px;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            font-size: 1em;
+            resize: vertical;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        .file-upload {
+            position: relative;
+            display: inline-block;
+            width: 100%;
+        }
+
+        .file-upload input[type=file] {
+            position: absolute;
+            opacity: 0;
+            width: 100%;
+            height: 100%;
+            cursor: pointer;
+        }
+
+        .file-upload-label {
+            display: block;
+            padding: 20px;
+            border: 2px dashed #e0e0e0;
+            border-radius: 10px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            background: #fafafa;
+        }
+
+        .file-upload-label:hover {
+            border-color: #667eea;
+            background: #f0f4ff;
+        }
+
+        .file-upload-label i {
+            font-size: 2em;
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+
+        .btn {
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 10px;
+            font-size: 1.1em;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 100%;
+            margin-top: 20px;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(102, 126, 234, 0.3);
+        }
+
+        .btn:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .result {
+            margin-top: 30px;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            display: none;
+        }
+
+        .result.success {
+            background: #e8f5e8;
+            border: 2px solid #4caf50;
+            color: #2e7d32;
+        }
+
+        .result.error {
+            background: #ffebee;
+            border: 2px solid #f44336;
+            color: #c62828;
+        }
+
+        .result h3 {
+            margin-bottom: 10px;
+            font-size: 1.5em;
+        }
+
+        .price {
+            font-size: 3em;
+            font-weight: bold;
+            color: #667eea;
+            margin: 20px 0;
+        }
+
+        .loading {
+            display: none;
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .spinner {
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #667eea;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 10px;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .example {
+            background: #f8f9fa;
+            border-left: 4px solid #667eea;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 0 10px 10px 0;
+        }
+
+        .example h4 {
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+
+        .example p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #e0e0e0;
+            color: #666;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+                margin: 10px;
+            }
+            
+            .header h1 {
+                font-size: 2em;
+            }
+            
+            .tabs {
+                flex-direction: column;
+            }
+            
+            .tab {
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🤖 价格谈判系统</h1>
+            <p>智能分析讨价还价对话，自动提取最终成交价格</p>
+        </div>
+
+        <div class="tabs">
+            <button class="tab active" onclick="switchTab('text')">📝 文本输入</button>
+            <button class="tab" onclick="switchTab('file')">📁 文件上传</button>
+        </div>
+
+        <!-- 文本输入标签页 -->
+        <div id="text-tab" class="tab-content active">
+            <div class="example">
+                <h4>💡 使用示例</h4>
+                <p>顾客：这件衣服多少钱？老板：原价1000，给你800吧。顾客：太贵了，600行不行？老板：好吧，成交。</p>
+            </div>
+            
+            <div class="form-group">
+                <label for="dialogue">请输入讨价还价对话内容：</label>
+                <textarea id="dialogue" placeholder="请在此输入完整的讨价还价对话内容..."></textarea>
+            </div>
+            
+            <button class="btn" onclick="analyzeText()">🔍 分析价格</button>
+        </div>
+
+        <!-- 文件上传标签页 -->
+        <div id="file-tab" class="tab-content">
+            <div class="example">
+                <h4>📋 文件要求</h4>
+                <p>支持 .txt 格式文件，文件内容应为完整的讨价还价对话文本</p>
+            </div>
+            
+            <div class="form-group">
+                <label>选择对话文件：</label>
+                <div class="file-upload">
+                    <input type="file" id="fileInput" accept=".txt" onchange="handleFileSelect()">
+                    <label for="fileInput" class="file-upload-label">
+                        <div>📁</div>
+                        <div>点击选择文件或拖拽文件到此处</div>
+                        <div style="font-size: 0.9em; color: #999; margin-top: 5px;">支持 .txt 格式</div>
+                    </label>
+                </div>
+            </div>
+            
+            <button class="btn" id="fileBtn" onclick="analyzeFile()" disabled>🔍 分析文件</button>
+        </div>
+
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+            <p>正在分析中，请稍候...</p>
+        </div>
+
+        <div class="result" id="result">
+            <h3 id="resultTitle"></h3>
+            <div class="price" id="resultPrice"></div>
+            <p id="resultMessage"></p>
+        </div>
+
+        <div class="footer">
+            <p>🚀 基于 FastAPI + 大模型技术 | 支持智谱AI & Ollama</p>
+            <p>📖 <a href="/docs" target="_blank" style="color: #667eea;">查看API文档</a> | 🔧 <a href="/health" target="_blank" style="color: #667eea;">系统状态</a></p>
+        </div>
+    </div>
+
+    <script>
+        let selectedFile = null;
+
+        function switchTab(tabName) {
+            // 隐藏所有标签页内容
+            document.querySelectorAll('.tab-content').forEach(content => {
+                content.classList.remove('active');
+            });
+            
+            // 移除所有标签的active类
+            document.querySelectorAll('.tab').forEach(tab => {
+                tab.classList.remove('active');
+            });
+            
+            // 显示选中的标签页
+            document.getElementById(tabName + '-tab').classList.add('active');
+            event.target.classList.add('active');
+        }
+
+        function handleFileSelect() {
+            const fileInput = document.getElementById('fileInput');
+            const fileBtn = document.getElementById('fileBtn');
+            
+            if (fileInput.files.length > 0) {
+                selectedFile = fileInput.files[0];
+                fileBtn.disabled = false;
+                fileBtn.textContent = `🔍 分析文件 (${selectedFile.name})`;
+            } else {
+                selectedFile = null;
+                fileBtn.disabled = true;
+                fileBtn.textContent = '🔍 分析文件';
+            }
+        }
+
+        async function analyzeText() {
+            const dialogue = document.getElementById('dialogue').value.trim();
+            
+            if (!dialogue) {
+                showResult('error', '错误', '', '请输入对话内容');
+                return;
+            }
+
+            showLoading(true);
+            
+            try {
+                const response = await fetch('/api/negotiation/price', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({ dialogue: dialogue })
+                });
+
+                const result = await response.text();
+                
+                if (response.ok) {
+                    showResult('success', '分析完成', result, `成功提取到最终成交价格：${result}`);
+                } else {
+                    showResult('error', '分析失败', '', result || '服务器错误');
+                }
+            } catch (error) {
+                showResult('error', '网络错误', '', '无法连接到服务器，请检查网络连接');
+            } finally {
+                showLoading(false);
+            }
+        }
+
+        async function analyzeFile() {
+            if (!selectedFile) {
+                showResult('error', '错误', '', '请选择文件');
+                return;
+            }
+
+            showLoading(true);
+            
+            try {
+                const formData = new FormData();
+                formData.append('file', selectedFile);
+
+                const response = await fetch('/api/negotiation/price/file', {
+                    method: 'POST',
+                    body: formData
+                });
+
+                const result = await response.text();
+                
+                if (response.ok) {
+                    showResult('success', '分析完成', result, `成功从文件中提取到最终成交价格：${result}`);
+                } else {
+                    showResult('error', '分析失败', '', result || '服务器错误');
+                }
+            } catch (error) {
+                showResult('error', '网络错误', '', '无法连接到服务器，请检查网络连接');
+            } finally {
+                showLoading(false);
+            }
+        }
+
+        function showLoading(show) {
+            document.getElementById('loading').style.display = show ? 'block' : 'none';
+        }
+
+        function showResult(type, title, price, message) {
+            const result = document.getElementById('result');
+            const resultTitle = document.getElementById('resultTitle');
+            const resultPrice = document.getElementById('resultPrice');
+            const resultMessage = document.getElementById('resultMessage');
+            
+            result.className = `result ${type}`;
+            resultTitle.textContent = title;
+            resultPrice.textContent = price;
+            resultMessage.textContent = message;
+            
+            result.style.display = 'block';
+            
+            // 滚动到结果区域
+            result.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // 页面加载完成后的初始化
+        document.addEventListener('DOMContentLoaded', function() {
+            // 添加示例文本到文本区域
+            const exampleText = `顾客：（拿起一件羊毛大衣仔细查看）老板，这件外套怎么卖的？料子摸着倒是不错。
+
+老板：（快步走来，笑容满面）这位女士您真是好眼光！这是今年最新款的澳洲羊毛大衣，版型正、保暖性好，原价要1880的，今天店庆活动，只要1280元。
+
+顾客：（微微皱眉）这么贵？我看这标价也就标了988啊。再说了，现在都开春了，冬装应该打折才对。
+
+老板：哎哟，您说的那是去年的旧款标价牌忘换了。您看这做工，（翻开内衬）全手工绗缝，还有这羊毛含量，（指着标签）95%的澳洲美利奴羊毛。这样吧，看您诚心要，给您个会员价，1100。
+
+顾客：（放下大衣作势要走）算了算了，太贵了，我去别家看看。
+
+老板：（急忙拦住）别急嘛，您诚心要的话，咱们好商量。您说个价？
+
+顾客：（转身，犹豫一下）600吧，我觉得这个价格差不多了。
+
+老板：（表情夸张）哎呀，这价格我进货都进不来！这样，（拿出计算器按了几下）最低980，再低我就要亏本了。
+
+顾客：680。（指着袖口）你看这里有点起球了，应该是挂版太久了吧？
+
+老板：（凑近查看）哎，这是展示时蹭到的，新货肯定没问题。这样，850，给您包个干洗护理。
+
+顾客：750，不行就算了。（拿出手机）我朋友说隔壁商场同样款式才卖700。
+
+老板：（苦笑）您这价砍得我肉疼啊...这样，800整，我再送您一条真丝围巾搭配，（取出围巾）原价都要198的。
+
+顾客：（仔细检查围巾质量）780吧，凑个吉利数字，行我就直接刷卡了。
+
+老板：（叹气摇头）您真是太会讲价了...算了算了，开个张图个吉利，那就780元吧，就当交个朋友了。以后多带朋友来照顾生意啊！`;
+
+            document.getElementById('dialogue').value = exampleText;
+        });
+    </script>
+</body>
+</html>

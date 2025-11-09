@@ -1,0 +1,1026 @@
+2025-09-18 16:26:37,302 - ERROR - 缺少必要的依赖包: No module named 'fastapi'
+2025-09-18 16:26:37,302 - INFO - 请运行: pip install fastapi uvicorn
+2025-09-18 16:27:17,292 - INFO - 🧪 商品正则构建: (苹果|香蕉|橙子|牛奶|可乐|面包)
+2025-09-18 16:27:17,294 - INFO - 🧩 商品配置加载完成，数量: 6 | 列表: ['苹果', '香蕉', '橙子', '牛奶', '可乐', '面包']
+2025-09-18 16:27:17,297 - ERROR - Form data requires "python-multipart" to be installed. 
+You can install "python-multipart" with: 
+
+pip install python-multipart
+
+2025-09-18 16:27:17,297 - ERROR - 启动服务器时出错: Form data requires "python-multipart" to be installed. 
+You can install "python-multipart" with: 
+
+pip install python-multipart
+
+2025-09-18 16:27:37,659 - INFO - 🧪 商品正则构建: (苹果|香蕉|橙子|牛奶|可乐|面包)
+2025-09-18 16:27:37,659 - INFO - 🧩 商品配置加载完成，数量: 6 | 列表: ['苹果', '香蕉', '橙子', '牛奶', '可乐', '面包']
+2025-09-18 16:27:37,664 - INFO - 服务器启动成功！
+2025-09-18 16:27:37,664 - INFO - 访问 http://localhost:8080/docs 查看API文档
+2025-09-18 16:27:37,667 - DEBUG - Using proactor: IocpProactor
+2025-09-18 20:55:26,016 - INFO - 🧪 商品正则构建: (苹果|香蕉|橙子|牛奶|可乐|面包)
+2025-09-18 20:55:26,017 - INFO - 🧩 商品配置加载完成，数量: 6 | 列表: ['苹果', '香蕉', '橙子', '牛奶', '可乐', '面包']
+2025-09-18 20:55:26,021 - INFO - 服务器启动成功！
+2025-09-18 20:55:26,021 - INFO - 访问 http://localhost:8080/docs 查看API文档
+2025-09-18 20:55:26,024 - DEBUG - Using proactor: IocpProactor
+2025-10-30 15:52:23,515 - INFO - 🧪 商品正则构建: (苹果|香蕉|橙子|牛奶|可乐|面包)
+2025-10-30 15:52:23,516 - INFO - 🧩 商品配置加载完成，数量: 6 | 列表: ['苹果', '香蕉', '橙子', '牛奶', '可乐', '面包']
+2025-10-30 15:52:23,527 - INFO - 服务器启动成功！
+2025-10-30 15:52:23,527 - INFO - 访问 http://localhost:8080/docs 查看API文档
+2025-10-30 15:52:23,537 - DEBUG - Using proactor: IocpProactor
+2025-10-30 15:57:54,148 - INFO - 🧪 商品正则构建: (苹果|香蕉|橙子|牛奶|可乐|面包)
+2025-10-30 15:57:54,149 - INFO - 🧩 商品配置加载完成，数量: 6 | 列表: ['苹果', '香蕉', '橙子', '牛奶', '可乐', '面包']
+2025-10-30 15:57:54,162 - INFO - 服务器启动成功！
+2025-10-30 15:57:54,163 - INFO - 访问 http://localhost:8080/docs 查看API文档
+2025-10-30 15:57:54,171 - DEBUG - Using proactor: IocpProactor
+2025-10-30 16:10:33,518 - DEBUG - Calling on_part_begin with no data
+2025-10-30 16:10:33,518 - DEBUG - Calling on_header_field with data[42:61]
+2025-10-30 16:10:33,518 - DEBUG - Calling on_header_value with data[63:116]
+2025-10-30 16:10:33,519 - DEBUG - Calling on_header_end with no data
+2025-10-30 16:10:33,519 - DEBUG - Calling on_header_field with data[118:130]
+2025-10-30 16:10:33,520 - DEBUG - Calling on_header_value with data[132:142]
+2025-10-30 16:10:33,520 - DEBUG - Calling on_header_end with no data
+2025-10-30 16:10:33,520 - DEBUG - Calling on_headers_finished with no data
+2025-10-30 16:10:33,520 - DEBUG - Calling on_part_data with data[146:1728]
+2025-10-30 16:10:33,522 - DEBUG - Calling on_part_end with no data
+2025-10-30 16:10:33,522 - DEBUG - Calling on_end with no data
+2025-10-30 18:04:02,443 - INFO - 🧪 商品正则构建: (苹果|香蕉|橙子|牛奶|可乐|面包)
+2025-10-30 18:04:02,445 - INFO - 🧩 商品配置加载完成，数量: 6 | 列表: ['苹果', '香蕉', '橙子', '牛奶', '可乐', '面包']
+2025-10-30 18:04:02,458 - INFO - 服务器启动成功！
+2025-10-30 18:04:02,458 - INFO - 访问 http://localhost:8080/docs 查看API文档
+2025-10-30 18:04:02,471 - DEBUG - Using proactor: IocpProactor
+2025-10-30 18:04:40,612 - DEBUG - Calling on_part_begin with no data
+2025-10-30 18:04:40,613 - DEBUG - Calling on_header_field with data[42:61]
+2025-10-30 18:04:40,613 - DEBUG - Calling on_header_value with data[63:116]
+2025-10-30 18:04:40,614 - DEBUG - Calling on_header_end with no data
+2025-10-30 18:04:40,614 - DEBUG - Calling on_header_field with data[118:130]
+2025-10-30 18:04:40,615 - DEBUG - Calling on_header_value with data[132:142]
+2025-10-30 18:04:40,616 - DEBUG - Calling on_header_end with no data
+2025-10-30 18:04:40,616 - DEBUG - Calling on_headers_finished with no data
+2025-10-30 18:04:40,616 - DEBUG - Calling on_part_data with data[146:1755]
+2025-10-30 18:04:40,617 - DEBUG - Calling on_part_end with no data
+2025-10-30 18:04:40,617 - DEBUG - Calling on_end with no data
+2025-10-30 20:40:04,239 - DEBUG - Calling on_part_begin with no data
+2025-10-30 20:40:04,246 - DEBUG - Calling on_header_field with data[42:61]
+2025-10-30 20:40:04,247 - DEBUG - Calling on_header_value with data[63:120]
+2025-10-30 20:40:04,247 - DEBUG - Calling on_header_end with no data
+2025-10-30 20:40:04,247 - DEBUG - Calling on_header_field with data[122:134]
+2025-10-30 20:40:04,247 - DEBUG - Calling on_header_value with data[136:146]
+2025-10-30 20:40:04,248 - DEBUG - Calling on_header_end with no data
+2025-10-30 20:40:04,248 - DEBUG - Calling on_headers_finished with no data
+2025-10-30 20:40:04,252 - DEBUG - Calling on_part_data with data[150:347]
+2025-10-30 20:40:04,252 - DEBUG - Calling on_part_data with data[0:2]
+2025-10-30 20:40:04,253 - DEBUG - Calling on_part_data with data[0:2]
+2025-10-30 20:40:04,253 - DEBUG - Calling on_part_end with no data
+2025-10-30 20:40:04,253 - DEBUG - Calling on_end with no data
+2025-10-30 20:42:48,018 - INFO - 🧪 商品正则构建: (苹果|香蕉|橙子|牛奶|可乐|面包)
+2025-10-30 20:42:48,018 - INFO - 🧩 商品配置加载完成，数量: 6 | 列表: ['苹果', '香蕉', '橙子', '牛奶', '可乐', '面包']
+2025-10-30 20:42:48,027 - INFO - 服务器启动成功！
+2025-10-30 20:42:48,029 - INFO - 访问 http://localhost:8080/docs 查看API文档
+2025-10-30 20:42:48,037 - DEBUG - Using proactor: IocpProactor
+2025-10-30 20:53:03,919 - INFO - 🧪 商品正则构建: (苹果|香蕉|橙子|牛奶|可乐|面包)
+2025-10-30 20:53:03,920 - INFO - 🧩 商品配置加载完成，数量: 6 | 列表: ['苹果', '香蕉', '橙子', '牛奶', '可乐', '面包']
+2025-10-30 20:53:03,929 - INFO - 服务器启动成功！
+2025-10-30 20:53:03,929 - INFO - 访问 http://localhost:8080/docs 查看API文档
+2025-10-30 20:53:03,936 - DEBUG - Using proactor: IocpProactor
+2025-10-30 21:01:50,241 - DEBUG - Calling on_part_begin with no data
+2025-10-30 21:01:50,241 - DEBUG - Calling on_header_field with data[42:61]
+2025-10-30 21:01:50,242 - DEBUG - Calling on_header_value with data[63:120]
+2025-10-30 21:01:50,242 - DEBUG - Calling on_header_end with no data
+2025-10-30 21:01:50,242 - DEBUG - Calling on_header_field with data[122:134]
+2025-10-30 21:01:50,242 - DEBUG - Calling on_header_value with data[136:146]
+2025-10-30 21:01:50,243 - DEBUG - Calling on_header_end with no data
+2025-10-30 21:01:50,243 - DEBUG - Calling on_headers_finished with no data
+2025-10-30 21:01:50,243 - DEBUG - Calling on_part_data with data[150:347]
+2025-10-30 21:01:50,244 - DEBUG - Calling on_part_data with data[0:2]
+2025-10-30 21:01:50,244 - DEBUG - Calling on_part_data with data[0:2]
+2025-10-30 21:01:50,244 - DEBUG - Calling on_part_end with no data
+2025-10-30 21:01:50,244 - DEBUG - Calling on_end with no data
+2025-10-30 21:01:58,329 - DEBUG - Calling on_part_begin with no data
+2025-10-30 21:01:58,329 - DEBUG - Calling on_header_field with data[42:61]
+2025-10-30 21:01:58,329 - DEBUG - Calling on_header_value with data[63:119]
+2025-10-30 21:01:58,329 - DEBUG - Calling on_header_end with no data
+2025-10-30 21:01:58,329 - DEBUG - Calling on_header_field with data[121:133]
+2025-10-30 21:01:58,330 - DEBUG - Calling on_header_value with data[135:145]
+2025-10-30 21:01:58,330 - DEBUG - Calling on_header_end with no data
+2025-10-30 21:01:58,330 - DEBUG - Calling on_headers_finished with no data
+2025-10-30 21:01:58,332 - DEBUG - Calling on_part_data with data[149:424]
+2025-10-30 21:01:58,332 - DEBUG - Calling on_part_data with data[0:2]
+2025-10-30 21:01:58,333 - DEBUG - Calling on_part_data with data[0:2]
+2025-10-30 21:01:58,334 - DEBUG - Calling on_part_end with no data
+2025-10-30 21:01:58,334 - DEBUG - Calling on_end with no data
+2025-10-30 21:39:33,836 - INFO - 🧪 商品正则构建: (苹果|香蕉|橙子|牛奶|可乐|面包)
+2025-10-30 21:39:33,837 - INFO - 🧩 商品配置加载完成，数量: 6 | 列表: ['苹果', '香蕉', '橙子', '牛奶', '可乐', '面包']
+2025-10-30 21:39:33,845 - INFO - 服务器启动成功！
+2025-10-30 21:39:33,845 - INFO - 访问 http://localhost:8080/docs 查看API文档
+2025-10-30 21:39:33,851 - DEBUG - Using proactor: IocpProactor
+2025-10-30 21:40:05,820 - INFO - 🧪 商品正则构建: (苹果|香蕉|橙子|牛奶|可乐|面包)
+2025-10-30 21:40:05,821 - INFO - 🧩 商品配置加载完成，数量: 6 | 列表: ['苹果', '香蕉', '橙子', '牛奶', '可乐', '面包']
+2025-10-30 21:40:05,828 - INFO - 服务器启动成功！
+2025-10-30 21:40:05,828 - INFO - 访问 http://localhost:8080/docs 查看API文档
+2025-10-30 21:40:05,835 - DEBUG - Using proactor: IocpProactor
+2025-10-30 21:43:36,846 - INFO - 🧪 商品正则构建: (苹果|香蕉|橙子|牛奶|可乐|面包)
+2025-10-30 21:43:36,846 - INFO - 🧩 商品配置加载完成，数量: 6 | 列表: ['苹果', '香蕉', '橙子', '牛奶', '可乐', '面包']
+2025-10-30 21:43:36,854 - INFO - 服务器启动成功！
+2025-10-30 21:43:36,854 - INFO - 访问 http://localhost:8080/docs 查看API文档
+2025-10-30 21:43:36,859 - DEBUG - Using proactor: IocpProactor
+2025-10-30 22:05:52,109 - INFO - 🧪 商品正则构建: (苹果|香蕉|橙子|牛奶|可乐|面包)
+2025-10-30 22:05:52,110 - INFO - 🧩 商品配置加载完成，数量: 6 | 列表: ['苹果', '香蕉', '橙子', '牛奶', '可乐', '面包']
+2025-10-30 22:05:52,118 - INFO - 服务器启动成功！
+2025-10-30 22:05:52,118 - INFO - 访问 http://localhost:8080/docs 查看API文档
+2025-10-30 22:05:52,124 - DEBUG - Using proactor: IocpProactor
+2025-10-30 22:34:37,337 - INFO - 🧪 商品正则构建: (苹果|香蕉|橙子|牛奶|可乐|面包)
+2025-10-30 22:34:37,337 - INFO - 🧩 商品配置加载完成，数量: 6 | 列表: ['苹果', '香蕉', '橙子', '牛奶', '可乐', '面包']
+2025-10-30 22:34:37,345 - INFO - 服务器启动成功！
+2025-10-30 22:34:37,345 - INFO - 访问 http://localhost:8080/docs 查看API文档
+2025-10-30 22:34:37,350 - DEBUG - Using proactor: IocpProactor
+2025-10-30 22:41:04,687 - INFO - 🧪 商品正则构建: (苹果|香蕉|橙子|牛奶|可乐|面包)
+2025-10-30 22:41:04,687 - INFO - 🧩 商品配置加载完成，数量: 6 | 列表: ['苹果', '香蕉', '橙子', '牛奶', '可乐', '面包']
+2025-10-30 22:41:04,695 - INFO - 服务器启动成功！
+2025-10-30 22:41:04,695 - INFO - 访问 http://localhost:8080/docs 查看API文档
+2025-10-30 22:41:04,701 - DEBUG - Using proactor: IocpProactor
+2025-10-31 09:42:12,863 - INFO - 🧪 商品正则构建: (苹果|香蕉|橙子|牛奶|可乐|面包)
+2025-10-31 09:42:12,865 - INFO - 🧩 商品配置加载完成，数量: 6 | 列表: ['苹果', '香蕉', '橙子', '牛奶', '可乐', '面包']
+2025-10-31 09:42:12,882 - INFO - 服务器启动成功！
+2025-10-31 09:42:12,883 - INFO - 访问 http://localhost:8080/docs 查看API文档
+2025-10-31 09:42:12,893 - DEBUG - Using proactor: IocpProactor
+2025-11-07 08:38:30,613 - INFO - 🧪 商品正则构建: (苹果|香蕉|橙子|牛奶|可乐|面包)
+2025-11-07 08:38:30,613 - INFO - 🧩 商品配置加载完成，数量: 6 | 列表: ['苹果', '香蕉', '橙子', '牛奶', '可乐', '面包']
+2025-11-07 08:38:30,617 - INFO - 服务器启动成功！
+2025-11-07 08:38:30,617 - INFO - 访问 http://localhost:8080/docs 查看API文档
+2025-11-07 08:38:30,622 - DEBUG - Using proactor: IocpProactor
+2025-11-07 08:39:06,249 - INFO - 🧪 商品正则构建: (苹果|香蕉|橙子|牛奶|可乐|面包)
+2025-11-07 08:39:06,250 - INFO - 🧩 商品配置加载完成，数量: 6 | 列表: ['苹果', '香蕉', '橙子', '牛奶', '可乐', '面包']
+2025-11-07 08:39:06,253 - INFO - 服务器启动成功！
+2025-11-07 08:39:06,253 - INFO - 访问 http://localhost:8080/docs 查看API文档
+2025-11-07 08:39:06,260 - DEBUG - Using proactor: IocpProactor
+2025-11-07 08:39:48,609 - INFO - 🧪 商品正则构建: (苹果|香蕉|橙子|牛奶|可乐|面包)
+2025-11-07 08:39:48,610 - INFO - 🧩 商品配置加载完成，数量: 6 | 列表: ['苹果', '香蕉', '橙子', '牛奶', '可乐', '面包']
+2025-11-07 08:39:48,612 - INFO - 服务器启动成功！
+2025-11-07 08:39:48,613 - INFO - 访问 http://localhost:8080/docs 查看API文档
+2025-11-07 08:39:48,618 - DEBUG - Using proactor: IocpProactor
+2025-11-07 08:40:59,585 - INFO - 🧪 商品正则构建: (苹果|香蕉|橙子|牛奶|可乐|面包)
+2025-11-07 08:40:59,586 - INFO - 🧩 商品配置加载完成，数量: 6 | 列表: ['苹果', '香蕉', '橙子', '牛奶', '可乐', '面包']
+2025-11-07 08:40:59,589 - INFO - 服务器启动成功！
+2025-11-07 08:40:59,589 - INFO - 访问 http://localhost:8080/docs 查看API文档
+2025-11-07 08:40:59,593 - DEBUG - Using proactor: IocpProactor
+2025-11-07 10:00:11,445 - INFO - 🧪 商品正则构建: (苹果|香蕉|橙子|牛奶|可乐|面包)
+2025-11-07 10:00:11,446 - INFO - 🧩 商品配置加载完成，数量: 6 | 列表: ['苹果', '香蕉', '橙子', '牛奶', '可乐', '面包']
+2025-11-07 10:00:11,449 - INFO - 服务器启动成功！
+2025-11-07 10:00:11,449 - INFO - 访问 http://localhost:8080/docs 查看API文档
+2025-11-07 10:00:11,457 - DEBUG - Using proactor: IocpProactor
+2025-11-07 16:16:45,715 - INFO - 🧪 商品正则构建: (苹果|香蕉|橙子|牛奶|可乐|面包)
+2025-11-07 16:16:45,716 - INFO - 🧩 商品配置加载完成，数量: 6 | 列表: ['苹果', '香蕉', '橙子', '牛奶', '可乐', '面包']
+2025-11-07 16:16:45,727 - INFO - 服务器启动成功！
+2025-11-07 16:16:45,727 - INFO - 访问 http://localhost:8080/docs 查看API文档
+2025-11-07 16:16:45,734 - DEBUG - Using proactor: IocpProactor
+2025-11-07 16:47:50,723 - INFO - 🧪 商品正则构建: (苹果|香蕉|橙子|牛奶|可乐|面包)
+2025-11-07 16:47:50,724 - INFO - 🧩 商品配置加载完成，数量: 6 | 列表: ['苹果', '香蕉', '橙子', '牛奶', '可乐', '面包']
+2025-11-07 16:47:50,732 - INFO - 服务器启动成功！
+2025-11-07 16:47:50,732 - INFO - 访问 http://localhost:8080/docs 查看API文档
+2025-11-07 16:47:50,737 - DEBUG - Using proactor: IocpProactor
+2025-11-07 16:48:21,403 - DEBUG - Calling on_part_begin with no data
+2025-11-07 16:48:21,405 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-07 16:48:21,406 - DEBUG - Calling on_header_value with data[63:120]
+2025-11-07 16:48:21,406 - DEBUG - Calling on_header_end with no data
+2025-11-07 16:48:21,406 - DEBUG - Calling on_header_field with data[122:134]
+2025-11-07 16:48:21,406 - DEBUG - Calling on_header_value with data[136:146]
+2025-11-07 16:48:21,406 - DEBUG - Calling on_header_end with no data
+2025-11-07 16:48:21,406 - DEBUG - Calling on_headers_finished with no data
+2025-11-07 16:48:21,407 - DEBUG - Calling on_part_data with data[150:347]
+2025-11-07 16:48:21,407 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-07 16:48:21,407 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-07 16:48:21,408 - DEBUG - Calling on_part_end with no data
+2025-11-07 16:48:21,408 - DEBUG - Calling on_end with no data
+2025-11-07 16:48:40,228 - DEBUG - Calling on_part_begin with no data
+2025-11-07 16:48:40,228 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-07 16:48:40,229 - DEBUG - Calling on_header_value with data[63:119]
+2025-11-07 16:48:40,229 - DEBUG - Calling on_header_end with no data
+2025-11-07 16:48:40,229 - DEBUG - Calling on_header_field with data[121:133]
+2025-11-07 16:48:40,229 - DEBUG - Calling on_header_value with data[135:145]
+2025-11-07 16:48:40,229 - DEBUG - Calling on_header_end with no data
+2025-11-07 16:48:40,230 - DEBUG - Calling on_headers_finished with no data
+2025-11-07 16:48:40,230 - DEBUG - Calling on_part_data with data[149:424]
+2025-11-07 16:48:40,231 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-07 16:48:40,231 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-07 16:48:40,232 - DEBUG - Calling on_part_end with no data
+2025-11-07 16:48:40,232 - DEBUG - Calling on_end with no data
+2025-11-07 16:50:26,334 - DEBUG - Calling on_part_begin with no data
+2025-11-07 16:50:26,335 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-07 16:50:26,335 - DEBUG - Calling on_header_value with data[63:119]
+2025-11-07 16:50:26,335 - DEBUG - Calling on_header_end with no data
+2025-11-07 16:50:26,335 - DEBUG - Calling on_header_field with data[121:133]
+2025-11-07 16:50:26,336 - DEBUG - Calling on_header_value with data[135:145]
+2025-11-07 16:50:26,336 - DEBUG - Calling on_header_end with no data
+2025-11-07 16:50:26,336 - DEBUG - Calling on_headers_finished with no data
+2025-11-07 16:50:26,336 - DEBUG - Calling on_part_data with data[149:424]
+2025-11-07 16:50:26,336 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-07 16:50:26,336 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-07 16:50:26,336 - DEBUG - Calling on_part_end with no data
+2025-11-07 16:50:26,336 - DEBUG - Calling on_end with no data
+2025-11-07 16:50:31,629 - DEBUG - Calling on_part_begin with no data
+2025-11-07 16:50:31,629 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-07 16:50:31,629 - DEBUG - Calling on_header_value with data[63:125]
+2025-11-07 16:50:31,630 - DEBUG - Calling on_header_end with no data
+2025-11-07 16:50:31,630 - DEBUG - Calling on_header_field with data[127:139]
+2025-11-07 16:50:31,630 - DEBUG - Calling on_header_value with data[141:151]
+2025-11-07 16:50:31,631 - DEBUG - Calling on_header_end with no data
+2025-11-07 16:50:31,631 - DEBUG - Calling on_headers_finished with no data
+2025-11-07 16:50:31,631 - DEBUG - Calling on_part_data with data[155:431]
+2025-11-07 16:50:31,632 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-07 16:50:31,632 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-07 16:50:31,632 - DEBUG - Calling on_part_end with no data
+2025-11-07 16:50:31,632 - DEBUG - Calling on_end with no data
+2025-11-07 16:50:58,671 - DEBUG - Calling on_part_begin with no data
+2025-11-07 16:50:58,672 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-07 16:50:58,672 - DEBUG - Calling on_header_value with data[63:125]
+2025-11-07 16:50:58,672 - DEBUG - Calling on_header_end with no data
+2025-11-07 16:50:58,673 - DEBUG - Calling on_header_field with data[127:139]
+2025-11-07 16:50:58,673 - DEBUG - Calling on_header_value with data[141:151]
+2025-11-07 16:50:58,673 - DEBUG - Calling on_header_end with no data
+2025-11-07 16:50:58,673 - DEBUG - Calling on_headers_finished with no data
+2025-11-07 16:50:58,673 - DEBUG - Calling on_part_data with data[155:431]
+2025-11-07 16:50:58,673 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-07 16:50:58,673 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-07 16:50:58,673 - DEBUG - Calling on_part_end with no data
+2025-11-07 16:50:58,675 - DEBUG - Calling on_end with no data
+2025-11-07 16:51:00,560 - DEBUG - Calling on_part_begin with no data
+2025-11-07 16:51:00,560 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-07 16:51:00,560 - DEBUG - Calling on_header_value with data[63:125]
+2025-11-07 16:51:00,560 - DEBUG - Calling on_header_end with no data
+2025-11-07 16:51:00,562 - DEBUG - Calling on_header_field with data[127:139]
+2025-11-07 16:51:00,562 - DEBUG - Calling on_header_value with data[141:151]
+2025-11-07 16:51:00,562 - DEBUG - Calling on_header_end with no data
+2025-11-07 16:51:00,562 - DEBUG - Calling on_headers_finished with no data
+2025-11-07 16:51:00,563 - DEBUG - Calling on_part_data with data[155:431]
+2025-11-07 16:51:00,564 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-07 16:51:00,564 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-07 16:51:00,564 - DEBUG - Calling on_part_end with no data
+2025-11-07 16:51:00,564 - DEBUG - Calling on_end with no data
+2025-11-07 16:51:01,182 - DEBUG - Calling on_part_begin with no data
+2025-11-07 16:51:01,182 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-07 16:51:01,182 - DEBUG - Calling on_header_value with data[63:125]
+2025-11-07 16:51:01,182 - DEBUG - Calling on_header_end with no data
+2025-11-07 16:51:01,183 - DEBUG - Calling on_header_field with data[127:139]
+2025-11-07 16:51:01,183 - DEBUG - Calling on_header_value with data[141:151]
+2025-11-07 16:51:01,183 - DEBUG - Calling on_header_end with no data
+2025-11-07 16:51:01,183 - DEBUG - Calling on_headers_finished with no data
+2025-11-07 16:51:01,184 - DEBUG - Calling on_part_data with data[155:431]
+2025-11-07 16:51:01,184 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-07 16:51:01,184 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-07 16:51:01,184 - DEBUG - Calling on_part_end with no data
+2025-11-07 16:51:01,184 - DEBUG - Calling on_end with no data
+2025-11-07 16:51:01,655 - DEBUG - Calling on_part_begin with no data
+2025-11-07 16:51:01,655 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-07 16:51:01,655 - DEBUG - Calling on_header_value with data[63:125]
+2025-11-07 16:51:01,656 - DEBUG - Calling on_header_end with no data
+2025-11-07 16:51:01,656 - DEBUG - Calling on_header_field with data[127:139]
+2025-11-07 16:51:01,656 - DEBUG - Calling on_header_value with data[141:151]
+2025-11-07 16:51:01,656 - DEBUG - Calling on_header_end with no data
+2025-11-07 16:51:01,657 - DEBUG - Calling on_headers_finished with no data
+2025-11-07 16:51:01,657 - DEBUG - Calling on_part_data with data[155:431]
+2025-11-07 16:51:01,657 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-07 16:51:01,658 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-07 16:51:01,658 - DEBUG - Calling on_part_end with no data
+2025-11-07 16:51:01,658 - DEBUG - Calling on_end with no data
+2025-11-07 16:53:35,104 - DEBUG - Calling on_part_begin with no data
+2025-11-07 16:53:35,104 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-07 16:53:35,104 - DEBUG - Calling on_header_value with data[63:125]
+2025-11-07 16:53:35,105 - DEBUG - Calling on_header_end with no data
+2025-11-07 16:53:35,105 - DEBUG - Calling on_header_field with data[127:139]
+2025-11-07 16:53:35,105 - DEBUG - Calling on_header_value with data[141:151]
+2025-11-07 16:53:35,105 - DEBUG - Calling on_header_end with no data
+2025-11-07 16:53:35,105 - DEBUG - Calling on_headers_finished with no data
+2025-11-07 16:53:35,106 - DEBUG - Calling on_part_data with data[155:428]
+2025-11-07 16:53:35,106 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-07 16:53:35,107 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-07 16:53:35,107 - DEBUG - Calling on_part_end with no data
+2025-11-07 16:53:35,107 - DEBUG - Calling on_end with no data
+2025-11-07 16:54:32,367 - DEBUG - Calling on_part_begin with no data
+2025-11-07 16:54:32,367 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-07 16:54:32,367 - DEBUG - Calling on_header_value with data[63:125]
+2025-11-07 16:54:32,367 - DEBUG - Calling on_header_end with no data
+2025-11-07 16:54:32,368 - DEBUG - Calling on_header_field with data[127:139]
+2025-11-07 16:54:32,368 - DEBUG - Calling on_header_value with data[141:151]
+2025-11-07 16:54:32,368 - DEBUG - Calling on_header_end with no data
+2025-11-07 16:54:32,369 - DEBUG - Calling on_headers_finished with no data
+2025-11-07 16:54:32,369 - DEBUG - Calling on_part_data with data[155:441]
+2025-11-07 16:54:32,369 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-07 16:54:32,369 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-07 16:54:32,370 - DEBUG - Calling on_part_end with no data
+2025-11-07 16:54:32,370 - DEBUG - Calling on_end with no data
+2025-11-07 16:54:58,109 - DEBUG - Calling on_part_begin with no data
+2025-11-07 16:54:58,109 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-07 16:54:58,109 - DEBUG - Calling on_header_value with data[63:123]
+2025-11-07 16:54:58,110 - DEBUG - Calling on_header_end with no data
+2025-11-07 16:54:58,110 - DEBUG - Calling on_header_field with data[125:137]
+2025-11-07 16:54:58,110 - DEBUG - Calling on_header_value with data[139:149]
+2025-11-07 16:54:58,110 - DEBUG - Calling on_header_end with no data
+2025-11-07 16:54:58,110 - DEBUG - Calling on_headers_finished with no data
+2025-11-07 16:54:58,110 - DEBUG - Calling on_part_data with data[153:463]
+2025-11-07 16:54:58,111 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-07 16:54:58,111 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-07 16:54:58,111 - DEBUG - Calling on_part_end with no data
+2025-11-07 16:54:58,111 - DEBUG - Calling on_end with no data
+2025-11-07 16:55:28,618 - DEBUG - Calling on_part_begin with no data
+2025-11-07 16:55:28,618 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-07 16:55:28,619 - DEBUG - Calling on_header_value with data[63:121]
+2025-11-07 16:55:28,619 - DEBUG - Calling on_header_end with no data
+2025-11-07 16:55:28,619 - DEBUG - Calling on_header_field with data[123:135]
+2025-11-07 16:55:28,619 - DEBUG - Calling on_header_value with data[137:147]
+2025-11-07 16:55:28,619 - DEBUG - Calling on_header_end with no data
+2025-11-07 16:55:28,620 - DEBUG - Calling on_headers_finished with no data
+2025-11-07 16:55:28,620 - DEBUG - Calling on_part_data with data[151:1475]
+2025-11-07 16:55:28,620 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-07 16:55:28,621 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-07 16:55:28,621 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-07 16:55:28,621 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-07 16:55:28,621 - DEBUG - Calling on_part_end with no data
+2025-11-07 16:55:28,621 - DEBUG - Calling on_end with no data
+2025-11-07 16:56:55,386 - DEBUG - Calling on_part_begin with no data
+2025-11-07 16:56:55,386 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-07 16:56:55,387 - DEBUG - Calling on_header_value with data[63:120]
+2025-11-07 16:56:55,387 - DEBUG - Calling on_header_end with no data
+2025-11-07 16:56:55,387 - DEBUG - Calling on_header_field with data[122:134]
+2025-11-07 16:56:55,387 - DEBUG - Calling on_header_value with data[136:146]
+2025-11-07 16:56:55,387 - DEBUG - Calling on_header_end with no data
+2025-11-07 16:56:55,389 - DEBUG - Calling on_headers_finished with no data
+2025-11-07 16:56:55,389 - DEBUG - Calling on_part_data with data[150:450]
+2025-11-07 16:56:55,389 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-07 16:56:55,389 - DEBUG - Calling on_part_end with no data
+2025-11-07 16:56:55,389 - DEBUG - Calling on_end with no data
+2025-11-07 16:57:19,272 - DEBUG - Calling on_part_begin with no data
+2025-11-07 16:57:19,272 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-07 16:57:19,273 - DEBUG - Calling on_header_value with data[63:120]
+2025-11-07 16:57:19,273 - DEBUG - Calling on_header_end with no data
+2025-11-07 16:57:19,273 - DEBUG - Calling on_header_field with data[122:134]
+2025-11-07 16:57:19,273 - DEBUG - Calling on_header_value with data[136:146]
+2025-11-07 16:57:19,273 - DEBUG - Calling on_header_end with no data
+2025-11-07 16:57:19,273 - DEBUG - Calling on_headers_finished with no data
+2025-11-07 16:57:19,273 - DEBUG - Calling on_part_data with data[150:349]
+2025-11-07 16:57:19,274 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-07 16:57:19,274 - DEBUG - Calling on_part_end with no data
+2025-11-07 16:57:19,274 - DEBUG - Calling on_end with no data
+2025-11-07 16:57:27,148 - DEBUG - Calling on_part_begin with no data
+2025-11-07 16:57:27,148 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-07 16:57:27,149 - DEBUG - Calling on_header_value with data[63:120]
+2025-11-07 16:57:27,149 - DEBUG - Calling on_header_end with no data
+2025-11-07 16:57:27,149 - DEBUG - Calling on_header_field with data[122:134]
+2025-11-07 16:57:27,150 - DEBUG - Calling on_header_value with data[136:146]
+2025-11-07 16:57:27,150 - DEBUG - Calling on_header_end with no data
+2025-11-07 16:57:27,150 - DEBUG - Calling on_headers_finished with no data
+2025-11-07 16:57:27,150 - DEBUG - Calling on_part_data with data[150:297]
+2025-11-07 16:57:27,150 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-07 16:57:27,150 - DEBUG - Calling on_part_end with no data
+2025-11-07 16:57:27,151 - DEBUG - Calling on_end with no data
+2025-11-07 16:57:44,435 - DEBUG - Calling on_part_begin with no data
+2025-11-07 16:57:44,436 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-07 16:57:44,436 - DEBUG - Calling on_header_value with data[63:120]
+2025-11-07 16:57:44,436 - DEBUG - Calling on_header_end with no data
+2025-11-07 16:57:44,436 - DEBUG - Calling on_header_field with data[122:134]
+2025-11-07 16:57:44,438 - DEBUG - Calling on_header_value with data[136:146]
+2025-11-07 16:57:44,438 - DEBUG - Calling on_header_end with no data
+2025-11-07 16:57:44,438 - DEBUG - Calling on_headers_finished with no data
+2025-11-07 16:57:44,438 - DEBUG - Calling on_part_data with data[150:477]
+2025-11-07 16:57:44,438 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-07 16:57:44,439 - DEBUG - Calling on_part_end with no data
+2025-11-07 16:57:44,439 - DEBUG - Calling on_end with no data
+2025-11-07 16:57:51,462 - DEBUG - Calling on_part_begin with no data
+2025-11-07 16:57:51,463 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-07 16:57:51,463 - DEBUG - Calling on_header_value with data[63:120]
+2025-11-07 16:57:51,463 - DEBUG - Calling on_header_end with no data
+2025-11-07 16:57:51,464 - DEBUG - Calling on_header_field with data[122:134]
+2025-11-07 16:57:51,464 - DEBUG - Calling on_header_value with data[136:146]
+2025-11-07 16:57:51,464 - DEBUG - Calling on_header_end with no data
+2025-11-07 16:57:51,464 - DEBUG - Calling on_headers_finished with no data
+2025-11-07 16:57:51,464 - DEBUG - Calling on_part_data with data[150:415]
+2025-11-07 16:57:51,465 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-07 16:57:51,465 - DEBUG - Calling on_part_end with no data
+2025-11-07 16:57:51,465 - DEBUG - Calling on_end with no data
+2025-11-07 17:05:36,632 - DEBUG - Calling on_part_begin with no data
+2025-11-07 17:05:36,632 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-07 17:05:36,632 - DEBUG - Calling on_header_value with data[63:120]
+2025-11-07 17:05:36,632 - DEBUG - Calling on_header_end with no data
+2025-11-07 17:05:36,632 - DEBUG - Calling on_header_field with data[122:134]
+2025-11-07 17:05:36,632 - DEBUG - Calling on_header_value with data[136:146]
+2025-11-07 17:05:36,634 - DEBUG - Calling on_header_end with no data
+2025-11-07 17:05:36,634 - DEBUG - Calling on_headers_finished with no data
+2025-11-07 17:05:36,634 - DEBUG - Calling on_part_data with data[150:415]
+2025-11-07 17:05:36,634 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-07 17:05:36,634 - DEBUG - Calling on_part_end with no data
+2025-11-07 17:05:36,634 - DEBUG - Calling on_end with no data
+2025-11-07 17:05:40,172 - DEBUG - Calling on_part_begin with no data
+2025-11-07 17:05:40,172 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-07 17:05:40,173 - DEBUG - Calling on_header_value with data[63:120]
+2025-11-07 17:05:40,173 - DEBUG - Calling on_header_end with no data
+2025-11-07 17:05:40,175 - DEBUG - Calling on_header_field with data[122:134]
+2025-11-07 17:05:40,175 - DEBUG - Calling on_header_value with data[136:146]
+2025-11-07 17:05:40,175 - DEBUG - Calling on_header_end with no data
+2025-11-07 17:05:40,176 - DEBUG - Calling on_headers_finished with no data
+2025-11-07 17:05:40,176 - DEBUG - Calling on_part_data with data[150:415]
+2025-11-07 17:05:40,176 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-07 17:05:40,177 - DEBUG - Calling on_part_end with no data
+2025-11-07 17:05:40,177 - DEBUG - Calling on_end with no data
+2025-11-07 17:05:40,847 - DEBUG - Calling on_part_begin with no data
+2025-11-07 17:05:40,848 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-07 17:05:40,848 - DEBUG - Calling on_header_value with data[63:120]
+2025-11-07 17:05:40,848 - DEBUG - Calling on_header_end with no data
+2025-11-07 17:05:40,849 - DEBUG - Calling on_header_field with data[122:134]
+2025-11-07 17:05:40,849 - DEBUG - Calling on_header_value with data[136:146]
+2025-11-07 17:05:40,849 - DEBUG - Calling on_header_end with no data
+2025-11-07 17:05:40,849 - DEBUG - Calling on_headers_finished with no data
+2025-11-07 17:05:40,850 - DEBUG - Calling on_part_data with data[150:415]
+2025-11-07 17:05:40,850 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-07 17:05:40,850 - DEBUG - Calling on_part_end with no data
+2025-11-07 17:05:40,850 - DEBUG - Calling on_end with no data
+2025-11-07 17:05:52,432 - DEBUG - Calling on_part_begin with no data
+2025-11-07 17:05:52,432 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-07 17:05:52,432 - DEBUG - Calling on_header_value with data[63:126]
+2025-11-07 17:05:52,432 - DEBUG - Calling on_header_end with no data
+2025-11-07 17:05:52,433 - DEBUG - Calling on_header_field with data[128:140]
+2025-11-07 17:05:52,433 - DEBUG - Calling on_header_value with data[142:152]
+2025-11-07 17:05:52,433 - DEBUG - Calling on_header_end with no data
+2025-11-07 17:05:52,433 - DEBUG - Calling on_headers_finished with no data
+2025-11-07 17:05:52,434 - DEBUG - Calling on_part_data with data[156:594]
+2025-11-07 17:05:52,434 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-07 17:05:52,434 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-07 17:05:52,434 - DEBUG - Calling on_part_end with no data
+2025-11-07 17:05:52,434 - DEBUG - Calling on_end with no data
+2025-11-07 17:06:35,737 - DEBUG - Calling on_part_begin with no data
+2025-11-07 17:06:35,738 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-07 17:06:35,738 - DEBUG - Calling on_header_value with data[63:126]
+2025-11-07 17:06:35,739 - DEBUG - Calling on_header_end with no data
+2025-11-07 17:06:35,739 - DEBUG - Calling on_header_field with data[128:140]
+2025-11-07 17:06:35,739 - DEBUG - Calling on_header_value with data[142:152]
+2025-11-07 17:06:35,739 - DEBUG - Calling on_header_end with no data
+2025-11-07 17:06:35,740 - DEBUG - Calling on_headers_finished with no data
+2025-11-07 17:06:35,740 - DEBUG - Calling on_part_data with data[156:616]
+2025-11-07 17:06:35,740 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-07 17:06:35,741 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-07 17:06:35,741 - DEBUG - Calling on_part_end with no data
+2025-11-07 17:06:35,741 - DEBUG - Calling on_end with no data
+2025-11-07 17:07:02,432 - DEBUG - Calling on_part_begin with no data
+2025-11-07 17:07:02,433 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-07 17:07:02,433 - DEBUG - Calling on_header_value with data[63:129]
+2025-11-07 17:07:02,433 - DEBUG - Calling on_header_end with no data
+2025-11-07 17:07:02,433 - DEBUG - Calling on_header_field with data[131:143]
+2025-11-07 17:07:02,433 - DEBUG - Calling on_header_value with data[145:155]
+2025-11-07 17:07:02,433 - DEBUG - Calling on_header_end with no data
+2025-11-07 17:07:02,433 - DEBUG - Calling on_headers_finished with no data
+2025-11-07 17:07:02,433 - DEBUG - Calling on_part_data with data[159:584]
+2025-11-07 17:07:02,435 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-07 17:07:02,435 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-07 17:07:02,435 - DEBUG - Calling on_part_end with no data
+2025-11-07 17:07:02,435 - DEBUG - Calling on_end with no data
+2025-11-07 17:07:12,678 - DEBUG - Calling on_part_begin with no data
+2025-11-07 17:07:12,678 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-07 17:07:12,679 - DEBUG - Calling on_header_value with data[63:129]
+2025-11-07 17:07:12,679 - DEBUG - Calling on_header_end with no data
+2025-11-07 17:07:12,679 - DEBUG - Calling on_header_field with data[131:143]
+2025-11-07 17:07:12,679 - DEBUG - Calling on_header_value with data[145:155]
+2025-11-07 17:07:12,679 - DEBUG - Calling on_header_end with no data
+2025-11-07 17:07:12,679 - DEBUG - Calling on_headers_finished with no data
+2025-11-07 17:07:12,679 - DEBUG - Calling on_part_data with data[159:584]
+2025-11-07 17:07:12,680 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-07 17:07:12,680 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-07 17:07:12,680 - DEBUG - Calling on_part_end with no data
+2025-11-07 17:07:12,680 - DEBUG - Calling on_end with no data
+2025-11-07 17:07:20,599 - DEBUG - Calling on_part_begin with no data
+2025-11-07 17:07:20,599 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-07 17:07:20,599 - DEBUG - Calling on_header_value with data[63:127]
+2025-11-07 17:07:20,600 - DEBUG - Calling on_header_end with no data
+2025-11-07 17:07:20,600 - DEBUG - Calling on_header_field with data[129:141]
+2025-11-07 17:07:20,600 - DEBUG - Calling on_header_value with data[143:153]
+2025-11-07 17:07:20,600 - DEBUG - Calling on_header_end with no data
+2025-11-07 17:07:20,600 - DEBUG - Calling on_headers_finished with no data
+2025-11-07 17:07:20,600 - DEBUG - Calling on_part_data with data[157:582]
+2025-11-07 17:07:20,600 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-07 17:07:20,602 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-07 17:07:20,602 - DEBUG - Calling on_part_end with no data
+2025-11-07 17:07:20,602 - DEBUG - Calling on_end with no data
+2025-11-08 16:57:11,381 - INFO - 🧪 商品正则构建: (苹果|香蕉|橙子|牛奶|可乐|面包)
+2025-11-08 16:57:11,382 - INFO - 🧩 商品配置加载完成，数量: 6 | 列表: ['苹果', '香蕉', '橙子', '牛奶', '可乐', '面包']
+2025-11-08 16:57:11,389 - INFO - 服务器启动成功！
+2025-11-08 16:57:11,389 - INFO - 访问 http://localhost:8080/docs 查看API文档
+2025-11-08 16:57:11,398 - DEBUG - Using proactor: IocpProactor
+2025-11-08 19:27:21,159 - DEBUG - Calling on_part_begin with no data
+2025-11-08 19:27:21,161 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-08 19:27:21,162 - DEBUG - Calling on_header_value with data[63:125]
+2025-11-08 19:27:21,162 - DEBUG - Calling on_header_end with no data
+2025-11-08 19:27:21,163 - DEBUG - Calling on_header_field with data[127:139]
+2025-11-08 19:27:21,164 - DEBUG - Calling on_header_value with data[141:151]
+2025-11-08 19:27:21,164 - DEBUG - Calling on_header_end with no data
+2025-11-08 19:27:21,164 - DEBUG - Calling on_headers_finished with no data
+2025-11-08 19:27:21,165 - DEBUG - Calling on_part_data with data[155:441]
+2025-11-08 19:27:21,165 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 19:27:21,166 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 19:27:21,166 - DEBUG - Calling on_part_end with no data
+2025-11-08 19:27:21,166 - DEBUG - Calling on_end with no data
+2025-11-08 20:04:36,772 - DEBUG - Calling on_part_begin with no data
+2025-11-08 20:04:36,772 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-08 20:04:36,773 - DEBUG - Calling on_header_value with data[63:125]
+2025-11-08 20:04:36,773 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:04:36,773 - DEBUG - Calling on_header_field with data[127:139]
+2025-11-08 20:04:36,773 - DEBUG - Calling on_header_value with data[141:151]
+2025-11-08 20:04:36,773 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:04:36,773 - DEBUG - Calling on_headers_finished with no data
+2025-11-08 20:04:36,773 - DEBUG - Calling on_part_data with data[155:441]
+2025-11-08 20:04:36,773 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:04:36,773 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:04:36,775 - DEBUG - Calling on_part_end with no data
+2025-11-08 20:04:36,775 - DEBUG - Calling on_end with no data
+2025-11-08 20:04:37,908 - DEBUG - Calling on_part_begin with no data
+2025-11-08 20:04:37,909 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-08 20:04:37,909 - DEBUG - Calling on_header_value with data[63:125]
+2025-11-08 20:04:37,909 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:04:37,909 - DEBUG - Calling on_header_field with data[127:139]
+2025-11-08 20:04:37,909 - DEBUG - Calling on_header_value with data[141:151]
+2025-11-08 20:04:37,910 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:04:37,910 - DEBUG - Calling on_headers_finished with no data
+2025-11-08 20:04:37,910 - DEBUG - Calling on_part_data with data[155:441]
+2025-11-08 20:04:37,911 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:04:37,911 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:04:37,912 - DEBUG - Calling on_part_end with no data
+2025-11-08 20:04:37,912 - DEBUG - Calling on_end with no data
+2025-11-08 20:05:00,069 - INFO - 🧪 商品正则构建: (苹果|香蕉|橙子|牛奶|可乐|面包)
+2025-11-08 20:05:00,070 - INFO - 🧩 商品配置加载完成，数量: 6 | 列表: ['苹果', '香蕉', '橙子', '牛奶', '可乐', '面包']
+2025-11-08 20:05:00,077 - INFO - 服务器启动成功！
+2025-11-08 20:05:00,077 - INFO - 访问 http://localhost:8080/docs 查看API文档
+2025-11-08 20:05:00,084 - DEBUG - Using proactor: IocpProactor
+2025-11-08 20:05:13,716 - DEBUG - Calling on_part_begin with no data
+2025-11-08 20:05:13,717 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-08 20:05:13,718 - DEBUG - Calling on_header_value with data[63:125]
+2025-11-08 20:05:13,718 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:05:13,718 - DEBUG - Calling on_header_field with data[127:139]
+2025-11-08 20:05:13,719 - DEBUG - Calling on_header_value with data[141:151]
+2025-11-08 20:05:13,719 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:05:13,719 - DEBUG - Calling on_headers_finished with no data
+2025-11-08 20:05:13,720 - DEBUG - Calling on_part_data with data[155:441]
+2025-11-08 20:05:13,720 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:05:13,720 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:05:13,720 - DEBUG - Calling on_part_end with no data
+2025-11-08 20:05:13,720 - DEBUG - Calling on_end with no data
+2025-11-08 20:10:21,387 - DEBUG - Calling on_part_begin with no data
+2025-11-08 20:10:21,388 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-08 20:10:21,388 - DEBUG - Calling on_header_value with data[63:125]
+2025-11-08 20:10:21,388 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:10:21,388 - DEBUG - Calling on_header_field with data[127:139]
+2025-11-08 20:10:21,388 - DEBUG - Calling on_header_value with data[141:151]
+2025-11-08 20:10:21,389 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:10:21,389 - DEBUG - Calling on_headers_finished with no data
+2025-11-08 20:10:21,389 - DEBUG - Calling on_part_data with data[155:441]
+2025-11-08 20:10:21,389 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:10:21,390 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:10:21,390 - DEBUG - Calling on_part_end with no data
+2025-11-08 20:10:21,390 - DEBUG - Calling on_end with no data
+2025-11-08 20:10:22,038 - DEBUG - Calling on_part_begin with no data
+2025-11-08 20:10:22,038 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-08 20:10:22,038 - DEBUG - Calling on_header_value with data[63:125]
+2025-11-08 20:10:22,038 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:10:22,038 - DEBUG - Calling on_header_field with data[127:139]
+2025-11-08 20:10:22,038 - DEBUG - Calling on_header_value with data[141:151]
+2025-11-08 20:10:22,039 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:10:22,039 - DEBUG - Calling on_headers_finished with no data
+2025-11-08 20:10:22,039 - DEBUG - Calling on_part_data with data[155:441]
+2025-11-08 20:10:22,039 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:10:22,040 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:10:22,040 - DEBUG - Calling on_part_end with no data
+2025-11-08 20:10:22,040 - DEBUG - Calling on_end with no data
+2025-11-08 20:10:44,403 - DEBUG - Calling on_part_begin with no data
+2025-11-08 20:10:44,403 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-08 20:10:44,403 - DEBUG - Calling on_header_value with data[63:125]
+2025-11-08 20:10:44,404 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:10:44,404 - DEBUG - Calling on_header_field with data[127:139]
+2025-11-08 20:10:44,404 - DEBUG - Calling on_header_value with data[141:151]
+2025-11-08 20:10:44,404 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:10:44,404 - DEBUG - Calling on_headers_finished with no data
+2025-11-08 20:10:44,405 - DEBUG - Calling on_part_data with data[155:441]
+2025-11-08 20:10:44,405 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:10:44,405 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:10:44,405 - DEBUG - Calling on_part_end with no data
+2025-11-08 20:10:44,405 - DEBUG - Calling on_end with no data
+2025-11-08 20:10:45,373 - DEBUG - Calling on_part_begin with no data
+2025-11-08 20:10:45,373 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-08 20:10:45,373 - DEBUG - Calling on_header_value with data[63:125]
+2025-11-08 20:10:45,373 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:10:45,374 - DEBUG - Calling on_header_field with data[127:139]
+2025-11-08 20:10:45,374 - DEBUG - Calling on_header_value with data[141:151]
+2025-11-08 20:10:45,374 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:10:45,374 - DEBUG - Calling on_headers_finished with no data
+2025-11-08 20:10:45,374 - DEBUG - Calling on_part_data with data[155:441]
+2025-11-08 20:10:45,375 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:10:45,375 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:10:45,375 - DEBUG - Calling on_part_end with no data
+2025-11-08 20:10:45,375 - DEBUG - Calling on_end with no data
+2025-11-08 20:18:38,826 - INFO - 🧪 商品正则构建: (苹果|香蕉|橙子|牛奶|可乐|面包)
+2025-11-08 20:18:38,827 - INFO - 🧩 商品配置加载完成，数量: 6 | 列表: ['苹果', '香蕉', '橙子', '牛奶', '可乐', '面包']
+2025-11-08 20:18:38,834 - INFO - 服务器启动成功！
+2025-11-08 20:18:38,835 - INFO - 访问 http://localhost:8080/docs 查看API文档
+2025-11-08 20:18:38,840 - DEBUG - Using proactor: IocpProactor
+2025-11-08 20:18:55,263 - DEBUG - Calling on_part_begin with no data
+2025-11-08 20:18:55,264 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-08 20:18:55,264 - DEBUG - Calling on_header_value with data[63:125]
+2025-11-08 20:18:55,264 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:18:55,264 - DEBUG - Calling on_header_field with data[127:139]
+2025-11-08 20:18:55,264 - DEBUG - Calling on_header_value with data[141:151]
+2025-11-08 20:18:55,264 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:18:55,264 - DEBUG - Calling on_headers_finished with no data
+2025-11-08 20:18:55,265 - DEBUG - Calling on_part_data with data[155:441]
+2025-11-08 20:18:55,265 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:18:55,265 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:18:55,266 - DEBUG - Calling on_part_end with no data
+2025-11-08 20:18:55,266 - DEBUG - Calling on_end with no data
+2025-11-08 20:19:12,568 - DEBUG - Calling on_part_begin with no data
+2025-11-08 20:19:12,568 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-08 20:19:12,569 - DEBUG - Calling on_header_value with data[63:125]
+2025-11-08 20:19:12,569 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:19:12,569 - DEBUG - Calling on_header_field with data[127:139]
+2025-11-08 20:19:12,569 - DEBUG - Calling on_header_value with data[141:151]
+2025-11-08 20:19:12,569 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:19:12,571 - DEBUG - Calling on_headers_finished with no data
+2025-11-08 20:19:12,571 - DEBUG - Calling on_part_data with data[155:428]
+2025-11-08 20:19:12,571 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:19:12,572 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:19:12,572 - DEBUG - Calling on_part_end with no data
+2025-11-08 20:19:12,572 - DEBUG - Calling on_end with no data
+2025-11-08 20:19:28,222 - DEBUG - Calling on_part_begin with no data
+2025-11-08 20:19:28,222 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-08 20:19:28,223 - DEBUG - Calling on_header_value with data[63:125]
+2025-11-08 20:19:28,223 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:19:28,223 - DEBUG - Calling on_header_field with data[127:139]
+2025-11-08 20:19:28,223 - DEBUG - Calling on_header_value with data[141:151]
+2025-11-08 20:19:28,224 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:19:28,224 - DEBUG - Calling on_headers_finished with no data
+2025-11-08 20:19:28,224 - DEBUG - Calling on_part_data with data[155:428]
+2025-11-08 20:19:28,224 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:19:28,225 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:19:28,225 - DEBUG - Calling on_part_end with no data
+2025-11-08 20:19:28,225 - DEBUG - Calling on_end with no data
+2025-11-08 20:19:40,613 - DEBUG - Calling on_part_begin with no data
+2025-11-08 20:19:40,614 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-08 20:19:40,614 - DEBUG - Calling on_header_value with data[63:119]
+2025-11-08 20:19:40,614 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:19:40,614 - DEBUG - Calling on_header_field with data[121:133]
+2025-11-08 20:19:40,614 - DEBUG - Calling on_header_value with data[135:145]
+2025-11-08 20:19:40,615 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:19:40,615 - DEBUG - Calling on_headers_finished with no data
+2025-11-08 20:19:40,615 - DEBUG - Calling on_part_data with data[149:424]
+2025-11-08 20:19:40,615 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:19:40,615 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:19:40,616 - DEBUG - Calling on_part_end with no data
+2025-11-08 20:19:40,616 - DEBUG - Calling on_end with no data
+2025-11-08 20:19:50,639 - DEBUG - Calling on_part_begin with no data
+2025-11-08 20:19:50,640 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-08 20:19:50,640 - DEBUG - Calling on_header_value with data[63:120]
+2025-11-08 20:19:50,640 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:19:50,640 - DEBUG - Calling on_header_field with data[122:134]
+2025-11-08 20:19:50,641 - DEBUG - Calling on_header_value with data[136:146]
+2025-11-08 20:19:50,642 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:19:50,642 - DEBUG - Calling on_headers_finished with no data
+2025-11-08 20:19:50,643 - DEBUG - Calling on_part_data with data[150:347]
+2025-11-08 20:19:50,643 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:19:50,644 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:19:50,644 - DEBUG - Calling on_part_end with no data
+2025-11-08 20:19:50,644 - DEBUG - Calling on_end with no data
+2025-11-08 20:20:17,259 - DEBUG - Calling on_part_begin with no data
+2025-11-08 20:20:17,260 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-08 20:20:17,260 - DEBUG - Calling on_header_value with data[63:125]
+2025-11-08 20:20:17,261 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:20:17,261 - DEBUG - Calling on_header_field with data[127:139]
+2025-11-08 20:20:17,261 - DEBUG - Calling on_header_value with data[141:151]
+2025-11-08 20:20:17,262 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:20:17,262 - DEBUG - Calling on_headers_finished with no data
+2025-11-08 20:20:17,262 - DEBUG - Calling on_part_data with data[155:441]
+2025-11-08 20:20:17,263 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:20:17,263 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:20:17,263 - DEBUG - Calling on_part_end with no data
+2025-11-08 20:20:17,263 - DEBUG - Calling on_end with no data
+2025-11-08 20:20:29,772 - DEBUG - Calling on_part_begin with no data
+2025-11-08 20:20:29,772 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-08 20:20:29,773 - DEBUG - Calling on_header_value with data[63:123]
+2025-11-08 20:20:29,773 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:20:29,773 - DEBUG - Calling on_header_field with data[125:137]
+2025-11-08 20:20:29,773 - DEBUG - Calling on_header_value with data[139:149]
+2025-11-08 20:20:29,774 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:20:29,774 - DEBUG - Calling on_headers_finished with no data
+2025-11-08 20:20:29,774 - DEBUG - Calling on_part_data with data[153:463]
+2025-11-08 20:20:29,774 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:20:29,775 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:20:29,775 - DEBUG - Calling on_part_end with no data
+2025-11-08 20:20:29,775 - DEBUG - Calling on_end with no data
+2025-11-08 20:20:46,632 - DEBUG - Calling on_part_begin with no data
+2025-11-08 20:20:46,632 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-08 20:20:46,633 - DEBUG - Calling on_header_value with data[63:121]
+2025-11-08 20:20:46,633 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:20:46,633 - DEBUG - Calling on_header_field with data[123:135]
+2025-11-08 20:20:46,634 - DEBUG - Calling on_header_value with data[137:147]
+2025-11-08 20:20:46,634 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:20:46,634 - DEBUG - Calling on_headers_finished with no data
+2025-11-08 20:20:46,635 - DEBUG - Calling on_part_data with data[151:1475]
+2025-11-08 20:20:46,635 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:20:46,635 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:20:46,635 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:20:46,635 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:20:46,635 - DEBUG - Calling on_part_end with no data
+2025-11-08 20:20:46,635 - DEBUG - Calling on_end with no data
+2025-11-08 20:21:10,607 - DEBUG - Calling on_part_begin with no data
+2025-11-08 20:21:10,608 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-08 20:21:10,608 - DEBUG - Calling on_header_value with data[63:120]
+2025-11-08 20:21:10,608 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:21:10,609 - DEBUG - Calling on_header_field with data[122:134]
+2025-11-08 20:21:10,609 - DEBUG - Calling on_header_value with data[136:146]
+2025-11-08 20:21:10,609 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:21:10,609 - DEBUG - Calling on_headers_finished with no data
+2025-11-08 20:21:10,609 - DEBUG - Calling on_part_data with data[150:349]
+2025-11-08 20:21:10,609 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:21:10,611 - DEBUG - Calling on_part_end with no data
+2025-11-08 20:21:10,611 - DEBUG - Calling on_end with no data
+2025-11-08 20:21:38,688 - DEBUG - Calling on_part_begin with no data
+2025-11-08 20:21:38,689 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-08 20:21:38,689 - DEBUG - Calling on_header_value with data[63:120]
+2025-11-08 20:21:38,690 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:21:38,690 - DEBUG - Calling on_header_field with data[122:134]
+2025-11-08 20:21:38,690 - DEBUG - Calling on_header_value with data[136:146]
+2025-11-08 20:21:38,691 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:21:38,691 - DEBUG - Calling on_headers_finished with no data
+2025-11-08 20:21:38,692 - DEBUG - Calling on_part_data with data[150:349]
+2025-11-08 20:21:38,693 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:21:38,694 - DEBUG - Calling on_part_end with no data
+2025-11-08 20:21:38,694 - DEBUG - Calling on_end with no data
+2025-11-08 20:21:46,571 - DEBUG - Calling on_part_begin with no data
+2025-11-08 20:21:46,571 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-08 20:21:46,572 - DEBUG - Calling on_header_value with data[63:120]
+2025-11-08 20:21:46,572 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:21:46,572 - DEBUG - Calling on_header_field with data[122:134]
+2025-11-08 20:21:46,572 - DEBUG - Calling on_header_value with data[136:146]
+2025-11-08 20:21:46,573 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:21:46,573 - DEBUG - Calling on_headers_finished with no data
+2025-11-08 20:21:46,573 - DEBUG - Calling on_part_data with data[150:297]
+2025-11-08 20:21:46,573 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:21:46,573 - DEBUG - Calling on_part_end with no data
+2025-11-08 20:21:46,573 - DEBUG - Calling on_end with no data
+2025-11-08 20:33:35,232 - INFO - 🧪 商品正则构建: (苹果|香蕉|橙子|牛奶|可乐|面包)
+2025-11-08 20:33:35,233 - INFO - 🧩 商品配置加载完成，数量: 6 | 列表: ['苹果', '香蕉', '橙子', '牛奶', '可乐', '面包']
+2025-11-08 20:33:35,240 - INFO - 服务器启动成功！
+2025-11-08 20:33:35,241 - INFO - 访问 http://localhost:8080/docs 查看API文档
+2025-11-08 20:33:35,245 - DEBUG - Using proactor: IocpProactor
+2025-11-08 20:33:51,977 - DEBUG - Calling on_part_begin with no data
+2025-11-08 20:33:51,978 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-08 20:33:51,978 - DEBUG - Calling on_header_value with data[63:120]
+2025-11-08 20:33:51,978 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:33:51,979 - DEBUG - Calling on_header_field with data[122:134]
+2025-11-08 20:33:51,979 - DEBUG - Calling on_header_value with data[136:146]
+2025-11-08 20:33:51,980 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:33:51,980 - DEBUG - Calling on_headers_finished with no data
+2025-11-08 20:33:51,980 - DEBUG - Calling on_part_data with data[150:297]
+2025-11-08 20:33:51,980 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:33:51,980 - DEBUG - Calling on_part_end with no data
+2025-11-08 20:33:51,982 - DEBUG - Calling on_end with no data
+2025-11-08 20:33:58,866 - DEBUG - Calling on_part_begin with no data
+2025-11-08 20:33:58,867 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-08 20:33:58,867 - DEBUG - Calling on_header_value with data[63:120]
+2025-11-08 20:33:58,867 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:33:58,867 - DEBUG - Calling on_header_field with data[122:134]
+2025-11-08 20:33:58,869 - DEBUG - Calling on_header_value with data[136:146]
+2025-11-08 20:33:58,869 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:33:58,870 - DEBUG - Calling on_headers_finished with no data
+2025-11-08 20:33:58,870 - DEBUG - Calling on_part_data with data[150:297]
+2025-11-08 20:33:58,872 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:33:58,872 - DEBUG - Calling on_part_end with no data
+2025-11-08 20:33:58,872 - DEBUG - Calling on_end with no data
+2025-11-08 20:34:03,187 - DEBUG - Calling on_part_begin with no data
+2025-11-08 20:34:03,188 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-08 20:34:03,188 - DEBUG - Calling on_header_value with data[63:120]
+2025-11-08 20:34:03,188 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:34:03,188 - DEBUG - Calling on_header_field with data[122:134]
+2025-11-08 20:34:03,189 - DEBUG - Calling on_header_value with data[136:146]
+2025-11-08 20:34:03,189 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:34:03,189 - DEBUG - Calling on_headers_finished with no data
+2025-11-08 20:34:03,190 - DEBUG - Calling on_part_data with data[150:347]
+2025-11-08 20:34:03,190 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:34:03,190 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:34:03,190 - DEBUG - Calling on_part_end with no data
+2025-11-08 20:34:03,190 - DEBUG - Calling on_end with no data
+2025-11-08 20:34:20,199 - DEBUG - Calling on_part_begin with no data
+2025-11-08 20:34:20,200 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-08 20:34:20,200 - DEBUG - Calling on_header_value with data[63:119]
+2025-11-08 20:34:20,201 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:34:20,201 - DEBUG - Calling on_header_field with data[121:133]
+2025-11-08 20:34:20,202 - DEBUG - Calling on_header_value with data[135:145]
+2025-11-08 20:34:20,203 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:34:20,203 - DEBUG - Calling on_headers_finished with no data
+2025-11-08 20:34:20,204 - DEBUG - Calling on_part_data with data[149:424]
+2025-11-08 20:34:20,205 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:34:20,205 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:34:20,205 - DEBUG - Calling on_part_end with no data
+2025-11-08 20:34:20,206 - DEBUG - Calling on_end with no data
+2025-11-08 20:34:24,931 - DEBUG - Calling on_part_begin with no data
+2025-11-08 20:34:24,932 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-08 20:34:24,932 - DEBUG - Calling on_header_value with data[63:125]
+2025-11-08 20:34:24,932 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:34:24,933 - DEBUG - Calling on_header_field with data[127:139]
+2025-11-08 20:34:24,933 - DEBUG - Calling on_header_value with data[141:151]
+2025-11-08 20:34:24,933 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:34:24,934 - DEBUG - Calling on_headers_finished with no data
+2025-11-08 20:34:24,934 - DEBUG - Calling on_part_data with data[155:428]
+2025-11-08 20:34:24,934 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:34:24,935 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:34:24,935 - DEBUG - Calling on_part_end with no data
+2025-11-08 20:34:24,936 - DEBUG - Calling on_end with no data
+2025-11-08 20:34:43,772 - DEBUG - Calling on_part_begin with no data
+2025-11-08 20:34:43,772 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-08 20:34:43,772 - DEBUG - Calling on_header_value with data[63:125]
+2025-11-08 20:34:43,772 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:34:43,773 - DEBUG - Calling on_header_field with data[127:139]
+2025-11-08 20:34:43,773 - DEBUG - Calling on_header_value with data[141:151]
+2025-11-08 20:34:43,773 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:34:43,773 - DEBUG - Calling on_headers_finished with no data
+2025-11-08 20:34:43,773 - DEBUG - Calling on_part_data with data[155:441]
+2025-11-08 20:34:43,774 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:34:43,774 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:34:43,774 - DEBUG - Calling on_part_end with no data
+2025-11-08 20:34:43,774 - DEBUG - Calling on_end with no data
+2025-11-08 20:34:54,497 - DEBUG - Calling on_part_begin with no data
+2025-11-08 20:34:54,499 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-08 20:34:54,499 - DEBUG - Calling on_header_value with data[63:123]
+2025-11-08 20:34:54,499 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:34:54,500 - DEBUG - Calling on_header_field with data[125:137]
+2025-11-08 20:34:54,500 - DEBUG - Calling on_header_value with data[139:149]
+2025-11-08 20:34:54,500 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:34:54,501 - DEBUG - Calling on_headers_finished with no data
+2025-11-08 20:34:54,501 - DEBUG - Calling on_part_data with data[153:463]
+2025-11-08 20:34:54,501 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:34:54,502 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:34:54,502 - DEBUG - Calling on_part_end with no data
+2025-11-08 20:34:54,502 - DEBUG - Calling on_end with no data
+2025-11-08 20:34:59,092 - DEBUG - Calling on_part_begin with no data
+2025-11-08 20:34:59,092 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-08 20:34:59,093 - DEBUG - Calling on_header_value with data[63:123]
+2025-11-08 20:34:59,093 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:34:59,093 - DEBUG - Calling on_header_field with data[125:137]
+2025-11-08 20:34:59,093 - DEBUG - Calling on_header_value with data[139:149]
+2025-11-08 20:34:59,094 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:34:59,094 - DEBUG - Calling on_headers_finished with no data
+2025-11-08 20:34:59,094 - DEBUG - Calling on_part_data with data[153:463]
+2025-11-08 20:34:59,094 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:34:59,095 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:34:59,095 - DEBUG - Calling on_part_end with no data
+2025-11-08 20:34:59,095 - DEBUG - Calling on_end with no data
+2025-11-08 20:35:04,893 - DEBUG - Calling on_part_begin with no data
+2025-11-08 20:35:04,893 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-08 20:35:04,893 - DEBUG - Calling on_header_value with data[63:121]
+2025-11-08 20:35:04,893 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:35:04,894 - DEBUG - Calling on_header_field with data[123:135]
+2025-11-08 20:35:04,894 - DEBUG - Calling on_header_value with data[137:147]
+2025-11-08 20:35:04,894 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:35:04,894 - DEBUG - Calling on_headers_finished with no data
+2025-11-08 20:35:04,895 - DEBUG - Calling on_part_data with data[151:1475]
+2025-11-08 20:35:04,895 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:35:04,895 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:35:04,895 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:35:04,895 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:35:04,896 - DEBUG - Calling on_part_end with no data
+2025-11-08 20:35:04,896 - DEBUG - Calling on_end with no data
+2025-11-08 20:35:20,088 - DEBUG - Calling on_part_begin with no data
+2025-11-08 20:35:20,088 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-08 20:35:20,089 - DEBUG - Calling on_header_value with data[63:120]
+2025-11-08 20:35:20,089 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:35:20,089 - DEBUG - Calling on_header_field with data[122:134]
+2025-11-08 20:35:20,089 - DEBUG - Calling on_header_value with data[136:146]
+2025-11-08 20:35:20,090 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:35:20,090 - DEBUG - Calling on_headers_finished with no data
+2025-11-08 20:35:20,090 - DEBUG - Calling on_part_data with data[150:450]
+2025-11-08 20:35:20,091 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:35:20,091 - DEBUG - Calling on_part_end with no data
+2025-11-08 20:35:20,091 - DEBUG - Calling on_end with no data
+2025-11-08 20:35:27,226 - DEBUG - Calling on_part_begin with no data
+2025-11-08 20:35:27,226 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-08 20:35:27,227 - DEBUG - Calling on_header_value with data[63:120]
+2025-11-08 20:35:27,227 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:35:27,227 - DEBUG - Calling on_header_field with data[122:134]
+2025-11-08 20:35:27,227 - DEBUG - Calling on_header_value with data[136:146]
+2025-11-08 20:35:27,227 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:35:27,227 - DEBUG - Calling on_headers_finished with no data
+2025-11-08 20:35:27,227 - DEBUG - Calling on_part_data with data[150:349]
+2025-11-08 20:35:27,227 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:35:27,227 - DEBUG - Calling on_part_end with no data
+2025-11-08 20:35:27,228 - DEBUG - Calling on_end with no data
+2025-11-08 20:35:45,579 - DEBUG - Calling on_part_begin with no data
+2025-11-08 20:35:45,579 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-08 20:35:45,580 - DEBUG - Calling on_header_value with data[63:120]
+2025-11-08 20:35:45,581 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:35:45,583 - DEBUG - Calling on_header_field with data[122:134]
+2025-11-08 20:35:45,584 - DEBUG - Calling on_header_value with data[136:146]
+2025-11-08 20:35:45,584 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:35:45,584 - DEBUG - Calling on_headers_finished with no data
+2025-11-08 20:35:45,585 - DEBUG - Calling on_part_data with data[150:297]
+2025-11-08 20:35:45,586 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:35:45,587 - DEBUG - Calling on_part_end with no data
+2025-11-08 20:35:45,588 - DEBUG - Calling on_end with no data
+2025-11-08 20:35:55,137 - DEBUG - Calling on_part_begin with no data
+2025-11-08 20:35:55,138 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-08 20:35:55,138 - DEBUG - Calling on_header_value with data[63:120]
+2025-11-08 20:35:55,138 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:35:55,138 - DEBUG - Calling on_header_field with data[122:134]
+2025-11-08 20:35:55,138 - DEBUG - Calling on_header_value with data[136:146]
+2025-11-08 20:35:55,138 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:35:55,138 - DEBUG - Calling on_headers_finished with no data
+2025-11-08 20:35:55,138 - DEBUG - Calling on_part_data with data[150:477]
+2025-11-08 20:35:55,139 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:35:55,139 - DEBUG - Calling on_part_end with no data
+2025-11-08 20:35:55,139 - DEBUG - Calling on_end with no data
+2025-11-08 20:36:06,635 - DEBUG - Calling on_part_begin with no data
+2025-11-08 20:36:06,636 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-08 20:36:06,636 - DEBUG - Calling on_header_value with data[63:120]
+2025-11-08 20:36:06,636 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:36:06,638 - DEBUG - Calling on_header_field with data[122:134]
+2025-11-08 20:36:06,638 - DEBUG - Calling on_header_value with data[136:146]
+2025-11-08 20:36:06,638 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:36:06,639 - DEBUG - Calling on_headers_finished with no data
+2025-11-08 20:36:06,639 - DEBUG - Calling on_part_data with data[150:477]
+2025-11-08 20:36:06,639 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:36:06,639 - DEBUG - Calling on_part_end with no data
+2025-11-08 20:36:06,640 - DEBUG - Calling on_end with no data
+2025-11-08 20:36:07,227 - DEBUG - Calling on_part_begin with no data
+2025-11-08 20:36:07,228 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-08 20:36:07,228 - DEBUG - Calling on_header_value with data[63:120]
+2025-11-08 20:36:07,228 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:36:07,228 - DEBUG - Calling on_header_field with data[122:134]
+2025-11-08 20:36:07,229 - DEBUG - Calling on_header_value with data[136:146]
+2025-11-08 20:36:07,229 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:36:07,229 - DEBUG - Calling on_headers_finished with no data
+2025-11-08 20:36:07,229 - DEBUG - Calling on_part_data with data[150:477]
+2025-11-08 20:36:07,231 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:36:07,231 - DEBUG - Calling on_part_end with no data
+2025-11-08 20:36:07,232 - DEBUG - Calling on_end with no data
+2025-11-08 20:47:19,122 - INFO - 🧪 商品正则构建: (苹果|香蕉|橙子|牛奶|可乐|面包|饼干)
+2025-11-08 20:47:19,123 - INFO - 🧩 商品配置加载完成，数量: 7 | 列表: ['苹果', '香蕉', '橙子', '牛奶', '可乐', '面包', '饼干']
+2025-11-08 20:47:19,132 - INFO - 服务器启动成功！
+2025-11-08 20:47:19,132 - INFO - 访问 http://localhost:8080/docs 查看API文档
+2025-11-08 20:47:19,137 - DEBUG - Using proactor: IocpProactor
+2025-11-08 20:47:36,321 - DEBUG - Calling on_part_begin with no data
+2025-11-08 20:47:36,322 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-08 20:47:36,322 - DEBUG - Calling on_header_value with data[63:120]
+2025-11-08 20:47:36,322 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:47:36,322 - DEBUG - Calling on_header_field with data[122:134]
+2025-11-08 20:47:36,322 - DEBUG - Calling on_header_value with data[136:146]
+2025-11-08 20:47:36,322 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:47:36,323 - DEBUG - Calling on_headers_finished with no data
+2025-11-08 20:47:36,323 - DEBUG - Calling on_part_data with data[150:477]
+2025-11-08 20:47:36,323 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:47:36,323 - DEBUG - Calling on_part_end with no data
+2025-11-08 20:47:36,323 - DEBUG - Calling on_end with no data
+2025-11-08 20:47:45,408 - DEBUG - Calling on_part_begin with no data
+2025-11-08 20:47:45,410 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-08 20:47:45,410 - DEBUG - Calling on_header_value with data[63:120]
+2025-11-08 20:47:45,410 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:47:45,410 - DEBUG - Calling on_header_field with data[122:134]
+2025-11-08 20:47:45,410 - DEBUG - Calling on_header_value with data[136:146]
+2025-11-08 20:47:45,410 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:47:45,410 - DEBUG - Calling on_headers_finished with no data
+2025-11-08 20:47:45,410 - DEBUG - Calling on_part_data with data[150:477]
+2025-11-08 20:47:45,411 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:47:45,411 - DEBUG - Calling on_part_end with no data
+2025-11-08 20:47:45,411 - DEBUG - Calling on_end with no data
+2025-11-08 20:47:53,748 - DEBUG - Calling on_part_begin with no data
+2025-11-08 20:47:53,750 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-08 20:47:53,750 - DEBUG - Calling on_header_value with data[63:125]
+2025-11-08 20:47:53,750 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:47:53,750 - DEBUG - Calling on_header_field with data[127:139]
+2025-11-08 20:47:53,750 - DEBUG - Calling on_header_value with data[141:151]
+2025-11-08 20:47:53,751 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:47:53,751 - DEBUG - Calling on_headers_finished with no data
+2025-11-08 20:47:53,751 - DEBUG - Calling on_part_data with data[155:428]
+2025-11-08 20:47:53,751 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:47:53,751 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:47:53,751 - DEBUG - Calling on_part_end with no data
+2025-11-08 20:47:53,752 - DEBUG - Calling on_end with no data
+2025-11-08 20:52:04,308 - INFO - 🧪 商品正则构建: (苹果|香蕉|橙子|牛奶|可乐|面包|饼干)
+2025-11-08 20:52:04,309 - INFO - 🧩 商品配置加载完成，数量: 7 | 列表: ['苹果', '香蕉', '橙子', '牛奶', '可乐', '面包', '饼干']
+2025-11-08 20:52:04,318 - INFO - 服务器启动成功！
+2025-11-08 20:52:04,318 - INFO - 访问 http://localhost:8080/docs 查看API文档
+2025-11-08 20:52:04,324 - DEBUG - Using proactor: IocpProactor
+2025-11-08 20:52:17,106 - DEBUG - Calling on_part_begin with no data
+2025-11-08 20:52:17,106 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-08 20:52:17,106 - DEBUG - Calling on_header_value with data[63:125]
+2025-11-08 20:52:17,108 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:52:17,108 - DEBUG - Calling on_header_field with data[127:139]
+2025-11-08 20:52:17,108 - DEBUG - Calling on_header_value with data[141:151]
+2025-11-08 20:52:17,108 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:52:17,108 - DEBUG - Calling on_headers_finished with no data
+2025-11-08 20:52:17,108 - DEBUG - Calling on_part_data with data[155:428]
+2025-11-08 20:52:17,108 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:52:17,108 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:52:17,110 - DEBUG - Calling on_part_end with no data
+2025-11-08 20:52:17,110 - DEBUG - Calling on_end with no data
+2025-11-08 20:52:36,495 - DEBUG - Calling on_part_begin with no data
+2025-11-08 20:52:36,495 - DEBUG - Calling on_header_field with data[42:61]
+2025-11-08 20:52:36,495 - DEBUG - Calling on_header_value with data[63:120]
+2025-11-08 20:52:36,496 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:52:36,496 - DEBUG - Calling on_header_field with data[122:134]
+2025-11-08 20:52:36,496 - DEBUG - Calling on_header_value with data[136:146]
+2025-11-08 20:52:36,496 - DEBUG - Calling on_header_end with no data
+2025-11-08 20:52:36,496 - DEBUG - Calling on_headers_finished with no data
+2025-11-08 20:52:36,496 - DEBUG - Calling on_part_data with data[150:477]
+2025-11-08 20:52:36,496 - DEBUG - Calling on_part_data with data[0:2]
+2025-11-08 20:52:36,497 - DEBUG - Calling on_part_end with no data
+2025-11-08 20:52:36,497 - DEBUG - Calling on_end with no data
